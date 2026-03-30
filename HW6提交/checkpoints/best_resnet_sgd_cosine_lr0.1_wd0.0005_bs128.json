@@ -1,0 +1,1 @@
+{"epoch": 90, "val_accuracy": 94.44, "args": {"model": "resnet", "optimizer": "sgd", "scheduler": "cosine", "learning_rate": 0.1, "weight_decay": 0.0005, "epochs": 100, "batch_size": 128, "val_ratio": 0.2, "seed": 42}}

@@ -1,0 +1,320 @@
+(pythonhomework) PS D:\D盘桌面\lab4>  python main.py --tasks 0
+
+
+
+(pythonhomework) PS D:\D盘桌面\lab4> python main.py --tasks 1
+Running task1 ...
+Computing disparity map for window_size=11, disparity_range=(0, 12), matching_function=SSD
+[Task1] window_size=11, disparity_range=(0,12), matching=SSD, time=17.331s
+w=11 dr=(0, 12) mf=SSD | MAE=0.712 RMSE=1.610 Bad-3px=0.055
+Computing disparity map for window_size=11, disparity_range=(0, 12), matching_function=SAD
+[Task1] window_size=11, disparity_range=(0,12), matching=SAD, time=21.662s
+w=11 dr=(0, 12) mf=SAD | MAE=0.693 RMSE=1.548 Bad-3px=0.049
+Computing disparity map for window_size=11, disparity_range=(0, 12), matching_function=normalized_correlation
+[Task1] window_size=11, disparity_range=(0,12), matching=normalized_correlation, time=91.969s
+w=11 dr=(0, 12) mf=normalized_correlation | MAE=0.756 RMSE=1.783 Bad-3px=0.064
+Computing disparity map for window_size=11, disparity_range=(0, 16), matching_function=SSD
+[Task1] window_size=11, disparity_range=(0,16), matching=SSD, time=25.497s
+w=11 dr=(0, 16) mf=SSD | MAE=0.680 RMSE=1.783 Bad-3px=0.060
+Computing disparity map for window_size=11, disparity_range=(0, 16), matching_function=SAD
+[Task1] window_size=11, disparity_range=(0,16), matching=SAD, time=26.615s
+w=11 dr=(0, 16) mf=SAD | MAE=0.656 RMSE=1.731 Bad-3px=0.054
+Computing disparity map for window_size=11, disparity_range=(0, 16), matching_function=normalized_correlation
+[Task1] window_size=11, disparity_range=(0,16), matching=normalized_correlation, time=127.336s
+w=11 dr=(0, 16) mf=normalized_correlation | MAE=0.714 RMSE=1.888 Bad-3px=0.065
+Computing disparity map for window_size=11, disparity_range=(0, 20), matching_function=SSD
+[Task1] window_size=11, disparity_range=(0,20), matching=SSD, time=31.754s
+w=11 dr=(0, 20) mf=SSD | MAE=0.699 RMSE=1.863 Bad-3px=0.061
+Computing disparity map for window_size=11, disparity_range=(0, 20), matching_function=SAD
+[Task1] window_size=11, disparity_range=(0,20), matching=SAD, time=32.712s
+w=11 dr=(0, 20) mf=SAD | MAE=0.666 RMSE=1.778 Bad-3px=0.055
+Computing disparity map for window_size=11, disparity_range=(0, 20), matching_function=normalized_correlation
+[Task1] window_size=11, disparity_range=(0,20), matching=normalized_correlation, time=151.997s
+w=11 dr=(0, 20) mf=normalized_correlation | MAE=0.768 RMSE=2.079 Bad-3px=0.070
+Computing disparity map for window_size=11, disparity_range=(0, 24), matching_function=SSD
+[Task1] window_size=11, disparity_range=(0,24), matching=SSD, time=36.502s
+w=11 dr=(0, 24) mf=SSD | MAE=0.744 RMSE=2.102 Bad-3px=0.062
+Computing disparity map for window_size=11, disparity_range=(0, 24), matching_function=SAD
+[Task1] window_size=11, disparity_range=(0,24), matching=SAD, time=37.019s
+w=11 dr=(0, 24) mf=SAD | MAE=0.694 RMSE=1.948 Bad-3px=0.056
+Computing disparity map for window_size=11, disparity_range=(0, 24), matching_function=normalized_correlation
+[Task1] window_size=11, disparity_range=(0,24), matching=normalized_correlation, time=181.809s
+w=11 dr=(0, 24) mf=normalized_correlation | MAE=0.824 RMSE=2.348 Bad-3px=0.072
+Computing disparity map for window_size=13, disparity_range=(0, 12), matching_function=SSD
+[Task1] window_size=13, disparity_range=(0,12), matching=SSD, time=19.828s
+w=13 dr=(0, 12) mf=SSD | MAE=0.713 RMSE=1.624 Bad-3px=0.057
+Computing disparity map for window_size=13, disparity_range=(0, 12), matching_function=SAD
+[Task1] window_size=13, disparity_range=(0,12), matching=SAD, time=20.174s
+w=13 dr=(0, 12) mf=SAD | MAE=0.688 RMSE=1.561 Bad-3px=0.051
+Computing disparity map for window_size=13, disparity_range=(0, 12), matching_function=normalized_correlation
+[Task1] window_size=13, disparity_range=(0,12), matching=normalized_correlation, time=69.081s
+w=13 dr=(0, 12) mf=normalized_correlation | MAE=0.736 RMSE=1.744 Bad-3px=0.063
+Computing disparity map for window_size=13, disparity_range=(0, 16), matching_function=SSD
+[Task1] window_size=13, disparity_range=(0,16), matching=SSD, time=9.450s
+w=13 dr=(0, 16) mf=SSD | MAE=0.676 RMSE=1.773 Bad-3px=0.061
+Computing disparity map for window_size=13, disparity_range=(0, 16), matching_function=SAD
+[Task1] window_size=13, disparity_range=(0,16), matching=SAD, time=16.868s
+w=13 dr=(0, 16) mf=SAD | MAE=0.640 RMSE=1.707 Bad-3px=0.055
+Computing disparity map for window_size=13, disparity_range=(0, 16), matching_function=normalized_correlation
+[Task1] window_size=13, disparity_range=(0,16), matching=normalized_correlation, time=94.879s
+w=13 dr=(0, 16) mf=normalized_correlation | MAE=0.689 RMSE=1.825 Bad-3px=0.064
+Computing disparity map for window_size=13, disparity_range=(0, 20), matching_function=SSD
+[Task1] window_size=13, disparity_range=(0,20), matching=SSD, time=13.165s
+w=13 dr=(0, 20) mf=SSD | MAE=0.688 RMSE=1.823 Bad-3px=0.062
+Computing disparity map for window_size=13, disparity_range=(0, 20), matching_function=SAD
+[Task1] window_size=13, disparity_range=(0,20), matching=SAD, time=11.703s
+w=13 dr=(0, 20) mf=SAD | MAE=0.646 RMSE=1.738 Bad-3px=0.055
+Computing disparity map for window_size=13, disparity_range=(0, 20), matching_function=normalized_correlation
+[Task1] window_size=13, disparity_range=(0,20), matching=normalized_correlation, time=69.553s
+w=13 dr=(0, 20) mf=normalized_correlation | MAE=0.724 RMSE=1.949 Bad-3px=0.068
+Computing disparity map for window_size=13, disparity_range=(0, 24), matching_function=SSD
+[Task1] window_size=13, disparity_range=(0,24), matching=SSD, time=31.813s
+w=13 dr=(0, 24) mf=SSD | MAE=0.722 RMSE=2.013 Bad-3px=0.063
+Computing disparity map for window_size=13, disparity_range=(0, 24), matching_function=SAD
+[Task1] window_size=13, disparity_range=(0,24), matching=SAD, time=37.776s
+w=13 dr=(0, 24) mf=SAD | MAE=0.665 RMSE=1.859 Bad-3px=0.055
+Computing disparity map for window_size=13, disparity_range=(0, 24), matching_function=normalized_correlation
+[Task1] window_size=13, disparity_range=(0,24), matching=normalized_correlation, time=181.407s
+w=13 dr=(0, 24) mf=normalized_correlation | MAE=0.771 RMSE=2.187 Bad-3px=0.070
+Computing disparity map for window_size=15, disparity_range=(0, 12), matching_function=SSD
+[Task1] window_size=15, disparity_range=(0,12), matching=SSD, time=20.084s
+w=15 dr=(0, 12) mf=SSD | MAE=0.723 RMSE=1.654 Bad-3px=0.060
+Computing disparity map for window_size=15, disparity_range=(0, 12), matching_function=SAD
+[Task1] window_size=15, disparity_range=(0,12), matching=SAD, time=20.981s
+w=15 dr=(0, 12) mf=SAD | MAE=0.691 RMSE=1.580 Bad-3px=0.053
+Computing disparity map for window_size=15, disparity_range=(0, 12), matching_function=normalized_correlation
+[Task1] window_size=15, disparity_range=(0,12), matching=normalized_correlation, time=94.937s
+w=15 dr=(0, 12) mf=normalized_correlation | MAE=0.739 RMSE=1.751 Bad-3px=0.064
+Computing disparity map for window_size=15, disparity_range=(0, 16), matching_function=SSD
+[Task1] window_size=15, disparity_range=(0,16), matching=SSD, time=25.992s
+w=15 dr=(0, 16) mf=SSD | MAE=0.680 RMSE=1.777 Bad-3px=0.063
+Computing disparity map for window_size=15, disparity_range=(0, 16), matching_function=SAD
+[Task1] window_size=15, disparity_range=(0,16), matching=SAD, time=26.277s
+w=15 dr=(0, 16) mf=SAD | MAE=0.638 RMSE=1.699 Bad-3px=0.056
+Computing disparity map for window_size=15, disparity_range=(0, 16), matching_function=normalized_correlation
+[Task1] window_size=15, disparity_range=(0,16), matching=normalized_correlation, time=122.415s
+w=15 dr=(0, 16) mf=normalized_correlation | MAE=0.681 RMSE=1.801 Bad-3px=0.064
+Computing disparity map for window_size=15, disparity_range=(0, 20), matching_function=SSD
+[Task1] window_size=15, disparity_range=(0,20), matching=SSD, time=32.081s
+w=15 dr=(0, 20) mf=SSD | MAE=0.685 RMSE=1.796 Bad-3px=0.063
+Computing disparity map for window_size=15, disparity_range=(0, 20), matching_function=SAD
+[Task1] window_size=15, disparity_range=(0,20), matching=SAD, time=32.467s
+w=15 dr=(0, 20) mf=SAD | MAE=0.640 RMSE=1.711 Bad-3px=0.056
+Computing disparity map for window_size=15, disparity_range=(0, 20), matching_function=normalized_correlation
+[Task1] window_size=15, disparity_range=(0,20), matching=normalized_correlation, time=145.872s
+w=15 dr=(0, 20) mf=normalized_correlation | MAE=0.706 RMSE=1.880 Bad-3px=0.067
+Computing disparity map for window_size=15, disparity_range=(0, 24), matching_function=SSD
+[Task1] window_size=15, disparity_range=(0,24), matching=SSD, time=36.926s
+w=15 dr=(0, 24) mf=SSD | MAE=0.713 RMSE=1.948 Bad-3px=0.064
+Computing disparity map for window_size=15, disparity_range=(0, 24), matching_function=SAD
+[Task1] window_size=15, disparity_range=(0,24), matching=SAD, time=38.000s
+w=15 dr=(0, 24) mf=SAD | MAE=0.659 RMSE=1.828 Bad-3px=0.057
+Computing disparity map for window_size=15, disparity_range=(0, 24), matching_function=normalized_correlation
+[Task1] window_size=15, disparity_range=(0,24), matching=normalized_correlation, time=178.955s
+w=15 dr=(0, 24) mf=normalized_correlation | MAE=0.738 RMSE=2.042 Bad-3px=0.068
+Computing disparity map for window_size=17, disparity_range=(0, 12), matching_function=SSD
+[Task1] window_size=17, disparity_range=(0,12), matching=SSD, time=20.931s
+w=17 dr=(0, 12) mf=SSD | MAE=0.735 RMSE=1.682 Bad-3px=0.063
+Computing disparity map for window_size=17, disparity_range=(0, 12), matching_function=SAD
+[Task1] window_size=17, disparity_range=(0,12), matching=SAD, time=21.316s
+w=17 dr=(0, 12) mf=SAD | MAE=0.696 RMSE=1.594 Bad-3px=0.055
+Computing disparity map for window_size=17, disparity_range=(0, 12), matching_function=normalized_correlation
+[Task1] window_size=17, disparity_range=(0,12), matching=normalized_correlation, time=98.167s
+w=17 dr=(0, 12) mf=normalized_correlation | MAE=0.742 RMSE=1.741 Bad-3px=0.066
+Computing disparity map for window_size=17, disparity_range=(0, 16), matching_function=SSD
+[Task1] window_size=17, disparity_range=(0,16), matching=SSD, time=27.061s
+w=17 dr=(0, 16) mf=SSD | MAE=0.686 RMSE=1.781 Bad-3px=0.064
+Computing disparity map for window_size=17, disparity_range=(0, 16), matching_function=SAD
+[Task1] window_size=17, disparity_range=(0,16), matching=SAD, time=28.243s
+w=17 dr=(0, 16) mf=SAD | MAE=0.639 RMSE=1.697 Bad-3px=0.057
+Computing disparity map for window_size=17, disparity_range=(0, 16), matching_function=normalized_correlation
+[Task1] window_size=17, disparity_range=(0,16), matching=normalized_correlation, time=115.978s
+w=17 dr=(0, 16) mf=normalized_correlation | MAE=0.686 RMSE=1.800 Bad-3px=0.065
+Computing disparity map for window_size=17, disparity_range=(0, 20), matching_function=SSD
+[Task1] window_size=17, disparity_range=(0,20), matching=SSD, time=33.124s
+w=17 dr=(0, 20) mf=SSD | MAE=0.689 RMSE=1.792 Bad-3px=0.064
+Computing disparity map for window_size=17, disparity_range=(0, 20), matching_function=SAD
+[Task1] window_size=17, disparity_range=(0,20), matching=SAD, time=35.483s
+w=17 dr=(0, 20) mf=SAD | MAE=0.640 RMSE=1.699 Bad-3px=0.057
+Computing disparity map for window_size=17, disparity_range=(0, 20), matching_function=normalized_correlation
+[Task1] window_size=17, disparity_range=(0,20), matching=normalized_correlation, time=140.112s
+w=17 dr=(0, 20) mf=normalized_correlation | MAE=0.700 RMSE=1.837 Bad-3px=0.068
+Computing disparity map for window_size=17, disparity_range=(0, 24), matching_function=SSD
+[Task1] window_size=17, disparity_range=(0,24), matching=SSD, time=39.605s
+w=17 dr=(0, 24) mf=SSD | MAE=0.709 RMSE=1.901 Bad-3px=0.065
+Computing disparity map for window_size=17, disparity_range=(0, 24), matching_function=SAD
+[Task1] window_size=17, disparity_range=(0,24), matching=SAD, time=41.500s
+w=17 dr=(0, 24) mf=SAD | MAE=0.653 RMSE=1.780 Bad-3px=0.058
+Computing disparity map for window_size=17, disparity_range=(0, 24), matching_function=normalized_correlation
+[Task1] window_size=17, disparity_range=(0,24), matching=normalized_correlation, time=182.905s
+w=17 dr=(0, 24) mf=normalized_correlation | MAE=0.727 RMSE=1.968 Bad-3px=0.069
+
+
+
+(pythonhomework) PS D:\D盘桌面\lab4>  python main.py --tasks 02
+Running task2 with cv2 results ...
+
+
+
+(pythonhomework) PS D:\D盘桌面\lab4>  python main.py --tasks 12
+Running task1 ...
+Computing disparity map for window_size=11, disparity_range=(0, 12), matching_function=SSD
+window_size=11, disparity_range=(0,12), matching=SSD, time=19.450s
+w=11 dr=(0, 12) mf=SSD | MAE=0.712 RMSE=1.610 Bad-3px=0.055
+Computing disparity map for window_size=11, disparity_range=(0, 12), matching_function=SAD
+window_size=11, disparity_range=(0,12), matching=SAD, time=22.597s
+w=11 dr=(0, 12) mf=SAD | MAE=0.693 RMSE=1.548 Bad-3px=0.049
+Computing disparity map for window_size=11, disparity_range=(0, 12), matching_function=normalized_correlation
+window_size=11, disparity_range=(0,12), matching=normalized_correlation, time=108.780s
+w=11 dr=(0, 12) mf=normalized_correlation | MAE=0.756 RMSE=1.783 Bad-3px=0.064
+Computing disparity map for window_size=11, disparity_range=(0, 16), matching_function=SSD
+window_size=11, disparity_range=(0,16), matching=SSD, time=9.847s
+w=11 dr=(0, 16) mf=SSD | MAE=0.680 RMSE=1.783 Bad-3px=0.060
+Computing disparity map for window_size=11, disparity_range=(0, 16), matching_function=SAD
+window_size=11, disparity_range=(0,16), matching=SAD, time=24.827s
+w=11 dr=(0, 16) mf=SAD | MAE=0.656 RMSE=1.731 Bad-3px=0.054
+Computing disparity map for window_size=11, disparity_range=(0, 16), matching_function=normalized_correlation
+window_size=11, disparity_range=(0,16), matching=normalized_correlation, time=119.311s
+w=11 dr=(0, 16) mf=normalized_correlation | MAE=0.714 RMSE=1.888 Bad-3px=0.065
+Computing disparity map for window_size=11, disparity_range=(0, 20), matching_function=SSD
+window_size=11, disparity_range=(0,20), matching=SSD, time=31.488s
+w=11 dr=(0, 20) mf=SSD | MAE=0.699 RMSE=1.863 Bad-3px=0.061
+Computing disparity map for window_size=11, disparity_range=(0, 20), matching_function=SAD
+window_size=11, disparity_range=(0,20), matching=SAD, time=32.272s
+w=11 dr=(0, 20) mf=SAD | MAE=0.666 RMSE=1.778 Bad-3px=0.055
+Computing disparity map for window_size=11, disparity_range=(0, 20), matching_function=normalized_correlation
+window_size=11, disparity_range=(0,20), matching=normalized_correlation, time=130.467s
+w=11 dr=(0, 20) mf=normalized_correlation | MAE=0.768 RMSE=2.079 Bad-3px=0.070
+Computing disparity map for window_size=11, disparity_range=(0, 24), matching_function=SSD
+window_size=11, disparity_range=(0,24), matching=SSD, time=16.084s
+w=11 dr=(0, 24) mf=SSD | MAE=0.744 RMSE=2.102 Bad-3px=0.062
+Computing disparity map for window_size=11, disparity_range=(0, 24), matching_function=SAD
+window_size=11, disparity_range=(0,24), matching=SAD, time=17.192s
+w=11 dr=(0, 24) mf=SAD | MAE=0.694 RMSE=1.948 Bad-3px=0.056
+Computing disparity map for window_size=11, disparity_range=(0, 24), matching_function=normalized_correlation
+window_size=11, disparity_range=(0,24), matching=normalized_correlation, time=121.155s
+w=11 dr=(0, 24) mf=normalized_correlation | MAE=0.824 RMSE=2.348 Bad-3px=0.072
+Computing disparity map for window_size=13, disparity_range=(0, 12), matching_function=SSD
+window_size=13, disparity_range=(0,12), matching=SSD, time=20.287s
+w=13 dr=(0, 12) mf=SSD | MAE=0.713 RMSE=1.624 Bad-3px=0.057
+Computing disparity map for window_size=13, disparity_range=(0, 12), matching_function=SAD
+window_size=13, disparity_range=(0,12), matching=SAD, time=20.321s
+w=13 dr=(0, 12) mf=SAD | MAE=0.688 RMSE=1.561 Bad-3px=0.051
+Computing disparity map for window_size=13, disparity_range=(0, 12), matching_function=normalized_correlation
+window_size=13, disparity_range=(0,12), matching=normalized_correlation, time=95.866s
+w=13 dr=(0, 12) mf=normalized_correlation | MAE=0.736 RMSE=1.744 Bad-3px=0.063
+Computing disparity map for window_size=13, disparity_range=(0, 16), matching_function=SSD
+window_size=13, disparity_range=(0,16), matching=SSD, time=25.896s
+w=13 dr=(0, 16) mf=SSD | MAE=0.676 RMSE=1.773 Bad-3px=0.061
+Computing disparity map for window_size=13, disparity_range=(0, 16), matching_function=SAD
+window_size=13, disparity_range=(0,16), matching=SAD, time=25.940s
+w=13 dr=(0, 16) mf=SAD | MAE=0.640 RMSE=1.707 Bad-3px=0.055
+Computing disparity map for window_size=13, disparity_range=(0, 16), matching_function=normalized_correlation
+window_size=13, disparity_range=(0,16), matching=normalized_correlation, time=115.223s
+w=13 dr=(0, 16) mf=normalized_correlation | MAE=0.689 RMSE=1.825 Bad-3px=0.064
+Computing disparity map for window_size=13, disparity_range=(0, 20), matching_function=SSD
+window_size=13, disparity_range=(0,20), matching=SSD, time=31.355s
+w=13 dr=(0, 20) mf=SSD | MAE=0.688 RMSE=1.823 Bad-3px=0.062
+Computing disparity map for window_size=13, disparity_range=(0, 20), matching_function=SAD
+window_size=13, disparity_range=(0,20), matching=SAD, time=31.898s
+w=13 dr=(0, 20) mf=SAD | MAE=0.646 RMSE=1.738 Bad-3px=0.055
+Computing disparity map for window_size=13, disparity_range=(0, 20), matching_function=normalized_correlation
+window_size=13, disparity_range=(0,20), matching=normalized_correlation, time=152.125s
+w=13 dr=(0, 20) mf=normalized_correlation | MAE=0.724 RMSE=1.949 Bad-3px=0.068
+Computing disparity map for window_size=13, disparity_range=(0, 24), matching_function=SSD
+window_size=13, disparity_range=(0,24), matching=SSD, time=36.688s
+w=13 dr=(0, 24) mf=SSD | MAE=0.722 RMSE=2.013 Bad-3px=0.063
+Computing disparity map for window_size=13, disparity_range=(0, 24), matching_function=SAD
+window_size=13, disparity_range=(0,24), matching=SAD, time=37.376s
+w=13 dr=(0, 24) mf=SAD | MAE=0.665 RMSE=1.859 Bad-3px=0.055
+Computing disparity map for window_size=13, disparity_range=(0, 24), matching_function=normalized_correlation
+window_size=13, disparity_range=(0,24), matching=normalized_correlation, time=173.218s
+w=13 dr=(0, 24) mf=normalized_correlation | MAE=0.771 RMSE=2.187 Bad-3px=0.070
+Computing disparity map for window_size=15, disparity_range=(0, 12), matching_function=SSD
+window_size=15, disparity_range=(0,12), matching=SSD, time=19.131s
+w=15 dr=(0, 12) mf=SSD | MAE=0.723 RMSE=1.654 Bad-3px=0.060
+Computing disparity map for window_size=15, disparity_range=(0, 12), matching_function=SAD
+window_size=15, disparity_range=(0,12), matching=SAD, time=19.727s
+w=15 dr=(0, 12) mf=SAD | MAE=0.691 RMSE=1.580 Bad-3px=0.053
+Computing disparity map for window_size=15, disparity_range=(0, 12), matching_function=normalized_correlation
+window_size=15, disparity_range=(0,12), matching=normalized_correlation, time=94.484s
+w=15 dr=(0, 12) mf=normalized_correlation | MAE=0.739 RMSE=1.751 Bad-3px=0.064
+Computing disparity map for window_size=15, disparity_range=(0, 16), matching_function=SSD
+window_size=15, disparity_range=(0,16), matching=SSD, time=25.526s
+w=15 dr=(0, 16) mf=SSD | MAE=0.680 RMSE=1.777 Bad-3px=0.063
+Computing disparity map for window_size=15, disparity_range=(0, 16), matching_function=SAD
+window_size=15, disparity_range=(0,16), matching=SAD, time=25.805s
+w=15 dr=(0, 16) mf=SAD | MAE=0.638 RMSE=1.699 Bad-3px=0.056
+Computing disparity map for window_size=15, disparity_range=(0, 16), matching_function=normalized_correlation
+window_size=15, disparity_range=(0,16), matching=normalized_correlation, time=121.722s
+w=15 dr=(0, 16) mf=normalized_correlation | MAE=0.681 RMSE=1.801 Bad-3px=0.064
+Computing disparity map for window_size=15, disparity_range=(0, 20), matching_function=SSD
+window_size=15, disparity_range=(0,20), matching=SSD, time=31.354s
+w=15 dr=(0, 20) mf=SSD | MAE=0.685 RMSE=1.796 Bad-3px=0.063
+Computing disparity map for window_size=15, disparity_range=(0, 20), matching_function=SAD
+window_size=15, disparity_range=(0,20), matching=SAD, time=31.340s
+w=15 dr=(0, 20) mf=SAD | MAE=0.640 RMSE=1.711 Bad-3px=0.056
+Computing disparity map for window_size=15, disparity_range=(0, 20), matching_function=normalized_correlation
+window_size=15, disparity_range=(0,20), matching=normalized_correlation, time=149.770s
+w=15 dr=(0, 20) mf=normalized_correlation | MAE=0.706 RMSE=1.880 Bad-3px=0.067
+Computing disparity map for window_size=15, disparity_range=(0, 24), matching_function=SSD
+window_size=15, disparity_range=(0,24), matching=SSD, time=36.335s
+w=15 dr=(0, 24) mf=SSD | MAE=0.713 RMSE=1.948 Bad-3px=0.064
+Computing disparity map for window_size=15, disparity_range=(0, 24), matching_function=SAD
+window_size=15, disparity_range=(0,24), matching=SAD, time=21.537s
+w=15 dr=(0, 24) mf=SAD | MAE=0.659 RMSE=1.828 Bad-3px=0.057
+Computing disparity map for window_size=15, disparity_range=(0, 24), matching_function=normalized_correlation
+window_size=15, disparity_range=(0,24), matching=normalized_correlation, time=81.153s
+w=15 dr=(0, 24) mf=normalized_correlation | MAE=0.738 RMSE=2.042 Bad-3px=0.068
+Computing disparity map for window_size=17, disparity_range=(0, 12), matching_function=SSD
+window_size=17, disparity_range=(0,12), matching=SSD, time=9.239s
+w=17 dr=(0, 12) mf=SSD | MAE=0.735 RMSE=1.682 Bad-3px=0.063
+Computing disparity map for window_size=17, disparity_range=(0, 12), matching_function=SAD
+window_size=17, disparity_range=(0,12), matching=SAD, time=6.869s
+w=17 dr=(0, 12) mf=SAD | MAE=0.696 RMSE=1.594 Bad-3px=0.055
+Computing disparity map for window_size=17, disparity_range=(0, 12), matching_function=normalized_correlation
+window_size=17, disparity_range=(0,12), matching=normalized_correlation, time=32.024s
+w=17 dr=(0, 12) mf=normalized_correlation | MAE=0.742 RMSE=1.741 Bad-3px=0.066
+Computing disparity map for window_size=17, disparity_range=(0, 16), matching_function=SSD
+window_size=17, disparity_range=(0,16), matching=SSD, time=9.813s
+w=17 dr=(0, 16) mf=SSD | MAE=0.686 RMSE=1.781 Bad-3px=0.064
+Computing disparity map for window_size=17, disparity_range=(0, 16), matching_function=SAD
+window_size=17, disparity_range=(0,16), matching=SAD, time=10.397s
+w=17 dr=(0, 16) mf=SAD | MAE=0.639 RMSE=1.697 Bad-3px=0.057
+Computing disparity map for window_size=17, disparity_range=(0, 16), matching_function=normalized_correlation
+window_size=17, disparity_range=(0,16), matching=normalized_correlation, time=49.392s
+w=17 dr=(0, 16) mf=normalized_correlation | MAE=0.686 RMSE=1.800 Bad-3px=0.065
+Computing disparity map for window_size=17, disparity_range=(0, 20), matching_function=SSD
+window_size=17, disparity_range=(0,20), matching=SSD, time=14.906s
+w=17 dr=(0, 20) mf=SSD | MAE=0.689 RMSE=1.792 Bad-3px=0.064
+Computing disparity map for window_size=17, disparity_range=(0, 20), matching_function=SAD
+window_size=17, disparity_range=(0,20), matching=SAD, time=19.349s
+w=17 dr=(0, 20) mf=SAD | MAE=0.640 RMSE=1.699 Bad-3px=0.057
+Computing disparity map for window_size=17, disparity_range=(0, 20), matching_function=normalized_correlation
+window_size=17, disparity_range=(0,20), matching=normalized_correlation, time=91.412s
+w=17 dr=(0, 20) mf=normalized_correlation | MAE=0.700 RMSE=1.837 Bad-3px=0.068
+Computing disparity map for window_size=17, disparity_range=(0, 24), matching_function=SSD
+window_size=17, disparity_range=(0,24), matching=SSD, time=21.413s
+w=17 dr=(0, 24) mf=SSD | MAE=0.709 RMSE=1.901 Bad-3px=0.065
+Computing disparity map for window_size=17, disparity_range=(0, 24), matching_function=SAD
+window_size=17, disparity_range=(0,24), matching=SAD, time=26.224s
+w=17 dr=(0, 24) mf=SAD | MAE=0.653 RMSE=1.780 Bad-3px=0.058
+Computing disparity map for window_size=17, disparity_range=(0, 24), matching_function=normalized_correlation
+window_size=17, disparity_range=(0,24), matching=normalized_correlation, time=68.844s
+w=17 dr=(0, 24) mf=normalized_correlation | MAE=0.727 RMSE=1.968 Bad-3px=0.069
+Running task2 with disparity maps from task1 ...
+
+
+
+(pythonhomework) PS D:\D盘桌面\lab4>  python main.py --tasks 3
+----------------- Task 3 -----------------
+time=105.872s (window=3, disp_range=(0,16), occ=40.0)
+DP Tsukuba: MAE=0.544 RMSE=1.418 Bad-3px=0.037
+
+
+
+(pythonhomework) PS D:\D盘桌面\lab4>  python main.py --tasks 23
+----------------- Task 3 -----------------
+time=59.115s (window=3, disp_range=(0,16), occ=40.0)
+DP Tsukuba: MAE=0.544 RMSE=1.418 Bad-3px=0.037
+Running task2 with disparity maps from task3 ...

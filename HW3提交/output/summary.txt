@@ -1,0 +1,10 @@
+library normalized residual:   7.126944e-05
+library unnormalized residual: 1.614981e-04
+lab normalized residual:       6.904024e-04
+lab unnormalized residual:     3.763402e-03
+lab_a residual: 13.6212, mean 2D distance: 0.6811
+lab_b residual: 15.6855, mean 2D distance: 0.7843
+lab reprojection residuals:   camA=10.7906, camB=1.5318
+library reprojection residuals: camA=24.6621, camB=28.6495
+house inliers: 125, avg residual: 0.016722
+gaudi inliers: 177, avg residual: 0.000120
